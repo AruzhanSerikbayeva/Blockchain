@@ -1,0 +1,126 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(135deg, #1f1f2e, #3a3a5e);
+    font-family: 'Poppins', sans-serif;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+header h1 {
+    font-size: 2.5rem;
+    color: #fff;
+    text-shadow: 0 0 10px #ff4c60, 0 0 20px #ff4c60;
+}
+
+#connectBtn {
+    margin-top: 15px;
+    padding: 12px 25px;
+    font-size: 16px;
+    font-weight: bold;
+    border: none;
+    border-radius: 30px;
+    background: linear-gradient(45deg, #ff4c60, #ffcc00);
+    color: #1f1f2e;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 0 15px #ff4c60;
+}
+
+#connectBtn:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 30px #ffcc00;
+}
+
+.score-board {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    background: rgba(255, 255, 255, 0.1);
+    border: 2px solid #fff;
+    padding: 20px 40px;
+    border-radius: 20px;
+    box-shadow: 0 0 20px rgba(255, 255, 255, 0.2);
+    font-size: 2rem;
+    position: relative;
+}
+
+.badge {
+    background: #ff4c60;
+    padding: 5px 12px;
+    border-radius: 12px;
+    font-size: 0.8rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    position: absolute;
+}
+
+#user-label {
+    left: -40px;
+    top: -20px;
+}
+
+#computer-label {
+    right: -40px;
+    top: -20px;
+}
+
+.result {
+    margin: 30px 0;
+    font-size: 1.8rem;
+    text-align: center;
+    text-shadow: 0 0 10px #ff4c60;
+}
+
+.choices {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 20px;
+}
+
+.choice {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    border: 3px solid #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: all 0.3s ease;
+    background: rgba(255, 255, 255, 0.05);
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.2);
+    cursor: pointer;
+}
+
+.choice img {
+    width: 60%;
+    transition: transform 0.3s ease;
+}
+
+.choice:hover {
+    transform: scale(1.2) rotate(10deg);
+    box-shadow: 0 0 20px #ff4c60;
+}
+
+#action-msg {
+    margin-top: 25px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    text-align: center;
+    text-shadow: 0 0 5px #ff4c60;
+}
